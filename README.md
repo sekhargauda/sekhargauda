@@ -112,9 +112,9 @@ A machine learning web application forecasting hourly bike rental demand using t
 
 <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=sekhargauda&show_icons=true&theme=nord&border_color=38bdf8&title_color=38bdf8&text_color=c9d1d9&icon_color=38bdf8&hide_border=false" alt="GitHub Stats" height="165"/>
 <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sekhargauda&layout=compact&theme=nord&border_color=38bdf8&title_color=38bdf8&text_color=c9d1d9&hide_border=false" alt="Top Languages" height="165"/>
-
+<!-- 
 <img src="https://streak-stats.demolab.com?user=sekhargauda&theme=nord&border=38bdf8&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
-
+!-->
 </div>
 <!-- 
 <br/>
