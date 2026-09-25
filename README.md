@@ -48,7 +48,8 @@ const developer = {
 
 An AI-powered learning platform designed to simplify the Indian Constitution using NLP and adaptive learning, featuring role-based access, gamification, and a 3D courtroom simulation.
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=sekhargauda&repo=SmartSanstha&theme=nord&border_color=38bdf8&title_color=38bdf8" alt="SmartSanstha repo card" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=sekhargauda&repo=SmartSanstha&theme=nord&border_color=38bdf8&title_color=38bdf8" alt="SmartSanstha repo card" />
+
 
 | Layer | Technology |
 |---|---|
@@ -65,7 +66,7 @@ An AI-powered learning platform designed to simplify the Indian Constitution usi
 
 A machine learning web application forecasting hourly bike rental demand using the Seoul Bike Sharing dataset, with an XGBoost model, weather API integration, and interactive demand visualizations.
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=sekhargauda&repo=Bike-Rental-Demand-Forecasting&theme=nord&border_color=38bdf8&title_color=38bdf8" alt="Bike Rental Demand Forecasting repo card" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=sekhargauda&repo=Bike-Rental-Demand-Forecasting&theme=nord&border_color=38bdf8&title_color=38bdf8" alt="Bike Rental Demand Forecasting repo card" />
 
 | Layer | Technology |
 |---|---|
