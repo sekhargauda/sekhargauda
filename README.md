@@ -2,7 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:38bdf8&height=220&section=header&text=Sekhar%20Gauda&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Software%20Developer%20%7C%20B.E.%20IT%20Graduate&descAlignY=55&descSize=18" width="100%" />
 
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile!;Explore+my+projects+and+repositories.;Building+software+that+solves+real-world+problems.;Always+learning.+Always+building.+Always+shipping." alt="Typing SVG" />
 </a>
@@ -30,7 +29,7 @@ const developer = {
     frontend: ["React", "HTML", "CSS"],
     backend: ["Node.js", "Express", "Flask"],
     database: ["MongoDB", "MySQL", "Firebase"],
-    cloud: ["AWS","Render"],
+    cloud: ["AWS", "Render"],
     tools: ["Git", "GitHub"],
   },
   launchedProjects: 4,
@@ -48,8 +47,8 @@ const developer = {
 
 An AI-powered learning platform designed to simplify the Indian Constitution using NLP and adaptive learning, featuring role-based access, gamification, and a 3D courtroom simulation.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sekhargauda&repo=SmartSanstha&theme=nord&border_color=38bdf8&title_color=38bdf8" alt="SmartSanstha repo card" />
-
+[![SmartSanstha Stars](https://img.shields.io/github/stars/sekhargauda/SmartSanstha?style=flat-square&logo=github&label=Stars)](https://github.com/sekhargauda/SmartSanstha)
+[![SmartSanstha Forks](https://img.shields.io/github/forks/sekhargauda/SmartSanstha?style=flat-square&logo=github&label=Forks)](https://github.com/sekhargauda/SmartSanstha)
 
 | Layer | Technology |
 |---|---|
@@ -66,7 +65,8 @@ An AI-powered learning platform designed to simplify the Indian Constitution usi
 
 A machine learning web application forecasting hourly bike rental demand using the Seoul Bike Sharing dataset, with an XGBoost model, weather API integration, and interactive demand visualizations.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sekhargauda&repo=Bike-Rental-Demand-Forecasting&theme=nord&border_color=38bdf8&title_color=38bdf8" alt="Bike Rental Demand Forecasting repo card" />
+[![Bike Rental Stars](https://img.shields.io/github/stars/sekhargauda/Bike-Rental-Demand-Forecasting?style=flat-square&logo=github&label=Stars)](https://github.com/sekhargauda/Bike-Rental-Demand-Forecasting)
+[![Bike Rental Forks](https://img.shields.io/github/forks/sekhargauda/Bike-Rental-Demand-Forecasting?style=flat-square&logo=github&label=Forks)](https://github.com/sekhargauda/Bike-Rental-Demand-Forecasting)
 
 | Layer | Technology |
 |---|---|
@@ -107,34 +107,13 @@ A machine learning web application forecasting hourly bike rental demand using t
 
 <br/>
 
-## 📊 GitHub Stats
+## 📊 GitHub
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=sekhargauda&show_icons=true&theme=nord&border_color=38bdf8&title_color=38bdf8&text_color=c9d1d9&icon_color=38bdf8&hide_border=false" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sekhargauda&layout=compact&theme=nord&border_color=38bdf8&title_color=38bdf8&text_color=c9d1d9&hide_border=false" alt="Top Languages" height="165"/>
-<!-- 
-<img src="https://streak-stats.demolab.com?user=sekhargauda&theme=nord&border=38bdf8&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
-!-->
-</div>
-<!-- 
-<br/>
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sekhargauda&theme=nord&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
-
-</div> -->
-
-<br/>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sekhargauda&theme=react-dark&bg_color=0D1117&color=38bdf8&line=38bdf8&point=ffffff&hide_border=true" alt="Activity Graph" width="100%" />
+[![GitHub](https://img.shields.io/badge/GitHub-sekhargauda-0D1117?style=for-the-badge&logo=github&logoColor=38bdf8)](https://github.com/sekhargauda)
+[![Repositories](https://img.shields.io/badge/Repositories-View%20on%20GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38bdf8)](https://github.com/sekhargauda?tab=repositories)
+[![Contributions](https://img.shields.io/badge/Contributions-View%20Activity-0D1117?style=for-the-badge&logo=github&logoColor=38bdf8)](https://github.com/sekhargauda?tab=overview)
 
 </div>
 
